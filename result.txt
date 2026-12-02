@@ -185,3 +185,46 @@ alilahbib@Alolo-2 microservices %
 
 
 
+
+lilahbib@Alolo-2 microservices % kubectl logs deployment/posts
+kubectl logs deployment/comments
+kubectl logs deployment/query
+
+> posts@1.0.0 start
+> nodemon index.js
+
+[nodemon] 2.0.22
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): *.*
+[nodemon] watching extensions: js,mjs,json
+[nodemon] starting `node index.js`
+Listening on 4000
+
+> comments@1.0.0 start
+> nodemon index.js
+
+[nodemon] 2.0.22
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): *.*
+[nodemon] watching extensions: js,mjs,json
+[nodemon] starting `node index.js`
+Listening on 4001
+
+> query@1.0.0 start
+> nodemon index.js
+
+[nodemon] 2.0.22
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): *.*
+[nodemon] watching extensions: js,mjs,json
+[nodemon] starting `node index.js`
+Listening on 4002
+connect ECONNREFUSED 10.97.74.214:4005
+alilahbib@Alolo-2 microservices % 
+
+
+
+
+
+
+
