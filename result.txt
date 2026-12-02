@@ -1,0 +1,187 @@
+alilahbib@Alolo-2 microservices % docker build -t posts ./posts
+docker build -t comments ./comments
+docker build -t query ./query
+docker build -t moderation ./moderation
+docker build -t event-bus ./event-bus
+docker build -t client ./client
+docker images
+[+] Building 12.8s (10/10) FINISHED                                                                                               docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                              0.0s
+ => => transferring dockerfile: 138B                                                                                                              0.0s
+ => [internal] load metadata for docker.io/library/node:alpine                                                                                    3.8s
+ => [internal] load .dockerignore                                                                                                                 0.0s
+ => => transferring context: 70B                                                                                                                  0.0s
+ => [1/5] FROM docker.io/library/node:alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f                              4.8s
+ => => resolve docker.io/library/node:alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f                              0.0s
+ => => sha256:ed01061633b9e28173e24148976c7e694294b97a3b52888e280fa273ed9706b9 444B / 444B                                                        0.1s
+ => => sha256:82f41a0d30d4fb2c37d376918dc7f5f1479968e0c4cbb1d83d24fdf37c5c0ec5 63.80MB / 63.80MB                                                  3.6s
+ => => sha256:b90627b8f4292fd3cb63f0f27f0b11c37f04ba88ef3b78d4948ea0ace18c85e9 4.19MB / 4.19MB                                                    1.3s
+ => => extracting sha256:b90627b8f4292fd3cb63f0f27f0b11c37f04ba88ef3b78d4948ea0ace18c85e9                                                         0.1s
+ => => extracting sha256:82f41a0d30d4fb2c37d376918dc7f5f1479968e0c4cbb1d83d24fdf37c5c0ec5                                                         1.2s
+ => => extracting sha256:ed01061633b9e28173e24148976c7e694294b97a3b52888e280fa273ed9706b9                                                         0.0s
+ => [internal] load build context                                                                                                                 0.0s
+ => => transferring context: 36.71kB                                                                                                              0.0s
+ => [2/5] WORKDIR /app                                                                                                                            0.3s
+ => [3/5] COPY package.json ./                                                                                                                    0.0s
+ => [4/5] RUN npm install                                                                                                                         3.0s
+ => [5/5] COPY . .                                                                                                                                0.0s
+ => exporting to image                                                                                                                            0.7s
+ => => exporting layers                                                                                                                           0.5s
+ => => exporting manifest sha256:4df8564f932d16ea994f28a080f70fbc7bc7c59c857fc02ab438611d3acf3cbd                                                 0.0s
+ => => exporting config sha256:9475c60a72e7c8a3bac4cef0e4566bcc35226c790e264f1db9bb2edcfd802896                                                   0.0s
+ => => exporting attestation manifest sha256:c526e5cc3f93e929d949152cda0c797417ee52ab4e03006897169b3f06aeea08                                     0.0s
+ => => exporting manifest list sha256:f42fc20be46aebe4679d34d3ee0ee4a67546f7835725caadc1426d90f7b36fc9                                            0.0s
+ => => naming to docker.io/library/posts:latest                                                                                                   0.0s
+ => => unpacking to docker.io/library/posts:latest                                                                                                0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/zanbse921k7uxsv4i2z2iagi6
+[+] Building 3.9s (10/10) FINISHED                                                                                                docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                              0.0s
+ => => transferring dockerfile: 138B                                                                                                              0.0s
+ => [internal] load metadata for docker.io/library/node:alpine                                                                                    0.3s
+ => [internal] load .dockerignore                                                                                                                 0.0s
+ => => transferring context: 71B                                                                                                                  0.0s
+ => [1/5] FROM docker.io/library/node:alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f                              0.0s
+ => => resolve docker.io/library/node:alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f                              0.0s
+ => [internal] load build context                                                                                                                 0.0s
+ => => transferring context: 37.45kB                                                                                                              0.0s
+ => CACHED [2/5] WORKDIR /app                                                                                                                     0.0s
+ => [3/5] COPY package.json ./                                                                                                                    0.0s
+ => [4/5] RUN npm install                                                                                                                         2.8s
+ => [5/5] COPY . .                                                                                                                                0.0s
+ => exporting to image                                                                                                                            0.7s
+ => => exporting layers                                                                                                                           0.5s
+ => => exporting manifest sha256:6487b1249a38b0ecdac3cf5b11d6a096c3594abe4e80ea9fa2573a799e55c978                                                 0.0s
+ => => exporting config sha256:7e4b2865e1582c4e732959d921fa5b50629a1ee344b3e0d348bef9054167a320                                                   0.0s
+ => => exporting attestation manifest sha256:57d088b8b0600a091c897456118448f16e1cd8427980f1c4ee46f8a8bafefdc0                                     0.0s
+ => => exporting manifest list sha256:53a684e3f42d7f1ef3476f34492230691c6266745e7d92e0b2db2e001c55f284                                            0.0s
+ => => naming to docker.io/library/comments:latest                                                                                                0.0s
+ => => unpacking to docker.io/library/comments:latest                                                                                             0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/2megll2zfx2en99773chh9vbo
+[+] Building 3.7s (10/10) FINISHED                                                                                                docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                              0.0s
+ => => transferring dockerfile: 138B                                                                                                              0.0s
+ => [internal] load metadata for docker.io/library/node:alpine                                                                                    0.2s
+ => [internal] load .dockerignore                                                                                                                 0.0s
+ => => transferring context: 71B                                                                                                                  0.0s
+ => [1/5] FROM docker.io/library/node:alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f                              0.0s
+ => => resolve docker.io/library/node:alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f                              0.0s
+ => [internal] load build context                                                                                                                 0.0s
+ => => transferring context: 37.23kB                                                                                                              0.0s
+ => CACHED [2/5] WORKDIR /app                                                                                                                     0.0s
+ => [3/5] COPY package.json ./                                                                                                                    0.0s
+ => [4/5] RUN npm install                                                                                                                         2.6s
+ => [5/5] COPY . .                                                                                                                                0.0s
+ => exporting to image                                                                                                                            0.7s
+ => => exporting layers                                                                                                                           0.4s
+ => => exporting manifest sha256:2beb919aa61f1ad9ecb3b02cef2e969c9b1d3d8555c5823c0548e670dc8189fe                                                 0.0s
+ => => exporting config sha256:d33783a689516b992f89dbdc10e331cb0a0ecd4bd7bfc028a0657b9d2c1bab26                                                   0.0s
+ => => exporting attestation manifest sha256:31f6a90fb68aff734b1d6545a16b6ba0e1c30c99d0bf8af0702f9ee33b44ca92                                     0.0s
+ => => exporting manifest list sha256:146542b0fc5c5a60ddb670d5afbd66f0c2680622fadfd575deb7a00d4bca46c6                                            0.0s
+ => => naming to docker.io/library/query:latest                                                                                                   0.0s
+ => => unpacking to docker.io/library/query:latest                                                                                                0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/wfmazqwh9zqqfwsrf80dqc2iq
+[+] Building 3.6s (10/10) FINISHED                                                                                                docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                              0.0s
+ => => transferring dockerfile: 138B                                                                                                              0.0s
+ => [internal] load metadata for docker.io/library/node:alpine                                                                                    0.3s
+ => [internal] load .dockerignore                                                                                                                 0.0s
+ => => transferring context: 71B                                                                                                                  0.0s
+ => [1/5] FROM docker.io/library/node:alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f                              0.0s
+ => => resolve docker.io/library/node:alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f                              0.0s
+ => [internal] load build context                                                                                                                 0.0s
+ => => transferring context: 35.95kB                                                                                                              0.0s
+ => CACHED [2/5] WORKDIR /app                                                                                                                     0.0s
+ => [3/5] COPY package.json ./                                                                                                                    0.0s
+ => [4/5] RUN npm install                                                                                                                         2.4s
+ => [5/5] COPY . .                                                                                                                                0.0s
+ => exporting to image                                                                                                                            0.7s
+ => => exporting layers                                                                                                                           0.4s
+ => => exporting manifest sha256:be42b0130019131a4f9a187b6451dec729b979cb19bb94c1f46d35d92e88e803                                                 0.0s
+ => => exporting config sha256:c5a17aad2eebd59aaf840f36e5b9997f1beae58a72256dd1b2dc4e09edabeebb                                                   0.0s
+ => => exporting attestation manifest sha256:c9c2adeca24bdcbf73167def06b45450d9fad92c1b00a49ad13c8f1d92f1668b                                     0.0s
+ => => exporting manifest list sha256:066ed9a32c36b9fdbee1771c4297e763c66aaea685f6ca9781acbebafcb2ec6c                                            0.0s
+ => => naming to docker.io/library/moderation:latest                                                                                              0.0s
+ => => unpacking to docker.io/library/moderation:latest                                                                                           0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/yvhv3vb36reosne7wxlijgxjk
+[+] Building 4.4s (10/10) FINISHED                                                                                                docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                              0.0s
+ => => transferring dockerfile: 138B                                                                                                              0.0s
+ => [internal] load metadata for docker.io/library/node:alpine                                                                                    0.2s
+ => [internal] load .dockerignore                                                                                                                 0.0s
+ => => transferring context: 71B                                                                                                                  0.0s
+ => [1/5] FROM docker.io/library/node:alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f                              0.0s
+ => => resolve docker.io/library/node:alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f                              0.0s
+ => [internal] load build context                                                                                                                 0.0s
+ => => transferring context: 36.15kB                                                                                                              0.0s
+ => CACHED [2/5] WORKDIR /app                                                                                                                     0.0s
+ => [3/5] COPY package.json ./                                                                                                                    0.0s
+ => [4/5] RUN npm install                                                                                                                         3.4s
+ => [5/5] COPY . .                                                                                                                                0.0s
+ => exporting to image                                                                                                                            0.6s
+ => => exporting layers                                                                                                                           0.4s
+ => => exporting manifest sha256:18f48f85dcc9cb4ff20c57d604ae370a37bfb1ec2657eac81843044fa4b97db2                                                 0.0s
+ => => exporting config sha256:133f6f579157254a3a51391cf2c09cb8d9516fb1b900646faaa76dc3b4a33e0f                                                   0.0s
+ => => exporting attestation manifest sha256:1ebfa9aa74ae79c20d54bdc19cef1d7df88246d74b4bc943015bfdf1565a089f                                     0.0s
+ => => exporting manifest list sha256:bda161258b2403bc4e634c7cf8ef42574b8ca57bc7c11c944e9ac6f0c30514b8                                            0.0s
+ => => naming to docker.io/library/event-bus:latest                                                                                               0.0s
+ => => unpacking to docker.io/library/event-bus:latest                                                                                            0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/vkpbizz07jvwf1vdiriflb64c
+[+] Building 65.4s (10/10) FINISHED                                                                                               docker:desktop-linux
+ => [internal] load build definition from Dockerfile                                                                                              0.0s
+ => => transferring dockerfile: 228B                                                                                                              0.0s
+ => [internal] load metadata for docker.io/library/node:alpine                                                                                    0.3s
+ => [internal] load .dockerignore                                                                                                                 0.0s
+ => => transferring context: 70B                                                                                                                  0.0s
+ => [1/5] FROM docker.io/library/node:alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f                              0.0s
+ => => resolve docker.io/library/node:alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f                              0.0s
+ => [internal] load build context                                                                                                                 0.0s
+ => => transferring context: 494.00kB                                                                                                             0.0s
+ => CACHED [2/5] WORKDIR /app                                                                                                                     0.0s
+ => [3/5] COPY package.json ./                                                                                                                    0.0s
+ => [4/5] RUN npm install                                                                                                                        47.8s
+ => [5/5] COPY . .                                                                                                                                0.2s
+ => exporting to image                                                                                                                           16.8s
+ => => exporting layers                                                                                                                          11.6s
+ => => exporting manifest sha256:df687118b8529d4305b78b2b5a9061dce7925a36d535b8d482855cd75965d3c1                                                 0.0s
+ => => exporting config sha256:9460440fbd59b62f4bebe363e40b4b35a38e05953433bf587673a9b6a77acfa2                                                   0.0s
+ => => exporting attestation manifest sha256:dc09db28f3477bc825e65c01b0efcee27abe00cd47113c3b6d39f5b0843ec3ce                                     0.0s
+ => => exporting manifest list sha256:a10778d3d9f061fcde35132f84a26401d880da867f9a9e2f6fdc19a1e258c01a                                            0.0s
+ => => naming to docker.io/library/client:latest                                                                                                  0.0s
+ => => unpacking to docker.io/library/client:latest                                                                                               5.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/tcs35mt7bm12koumf7ums7gyw
+REPOSITORY                                           TAG                                                                           IMAGE ID       CREATED              SIZE
+client                                               latest                                                                        a10778d3d9f0   17 seconds ago       1.36GB
+event-bus                                            latest                                                                        bda161258b24   About a minute ago   292MB
+moderation                                           latest                                                                        066ed9a32c36   About a minute ago   292MB
+query                                                latest                                                                        146542b0fc5c   About a minute ago   292MB
+comments                                             latest                                                                        53a684e3f42d   About a minute ago   292MB
+posts                                                latest                                                                        f42fc20be46a   About a minute ago   292MB
+httpd                                                2.4                                                                           eef26a140e28   8 days ago           205MB
+postgres                                             16-alpine                                                                     0cefaabd882e   5 weeks ago          411MB
+nginx                                                1.27                                                                          6784fb0834aa   19 months ago        281MB
+registry.k8s.io/ingress-nginx/controller             <none>                                                                        d2fbc4ec70d8   20 months ago        408MB
+registry.k8s.io/ingress-nginx/kube-webhook-certgen   <none>                                                                        e8825994b7a2   20 months ago        94.2MB
+docker/desktop-kubernetes                            kubernetes-v1.32.2-cni-v1.6.0-critools-v1.31.1-cri-dockerd-v0.3.16-1-debian   fdd1722efdcc   21 months ago        570MB
+registry.k8s.io/kube-apiserver                       v1.32.2                                                                       c47449f3e751   21 months ago        123MB
+registry.k8s.io/kube-scheduler                       v1.32.2                                                                       45710d74cfd5   21 months ago        90.1MB
+registry.k8s.io/kube-controller-manager              v1.32.2                                                                       399aa50f4d13   21 months ago        114MB
+registry.k8s.io/kube-proxy                           v1.32.2                                                                       83c025f0faa6   21 months ago        128MB
+registry.k8s.io/etcd                                 3.5.16-0                                                                      c6a9d11cc5c0   2 years ago          213MB
+registry.k8s.io/coredns/coredns                      v1.11.3                                                                       9caabbf6238b   2 years ago          81.8MB
+registry.k8s.io/pause                                3.10                                                                          ee6521f290b2   2 years ago          786kB
+docker/desktop-vpnkit-controller                     dc331cb22850be0cdd97c84a9cfecaf44a1afb6e                                      7ecf567ea070   3 years ago          44.7MB
+docker/desktop-storage-provisioner                   v2.0                                                                          115d77efe6e2   5 years ago          56MB
+alilahbib@Alolo-2 microservices % 
+
+
+
+
+
+
+
