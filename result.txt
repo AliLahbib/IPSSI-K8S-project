@@ -228,3 +228,69 @@ alilahbib@Alolo-2 microservices %
 
 
 
+
+
+
+
+on a ouvrire le http://localhost et creer un post avec le text 
+puis on a lancer 
+kubectl logs deployment/comments
+pour verifier le log 
+alilahbib@Alolo-2 microservices % kubectl logs deployment/comments
+
+
+> comments@1.0.0 start
+> nodemon index.js
+
+[nodemon] 2.0.22
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): *.*
+[nodemon] watching extensions: js,mjs,json
+[nodemon] starting `node index.js`
+Listening on 4001
+Event Received: PostCreated
+
+puis un curl pour fetcher les comments 
+curl http://localhost/posts
+{"ec254b00":{"id":"ec254b00","title":"Hello IPSSI","comments":[]}}% 
+
+on a ajouter un commentaire au post precedent 
+alilahbib@Alolo-2 microservices % curl -s -X POST http://localhost/posts/ec254b00/comments -H 'Content-Type: application/json' -d '{"content":"salut"}' 
+[{"id":"d0c863b8","content":"salut","status":"pending"}]%                                                                                              
+alilahbib@Alolo-2 microservices % 
+
+autre commentaire
+alilahbib@Alolo-2 microservices % curl -s -X POST http://localhost/posts/ec254b00/comments -H 'Content-Type: application/json' -d '{"content":"j aime orange"}'
+[{"id":"d0c863b8","content":"salut","status":"approved"},{"id":"b54968f2","content":"j aime orange","status":"pending"}]%                              
+alilahbib@Alolo-2 microservices % 
+
+
+et reverifier le log 
+alilahbib@Alolo-2 microservices % curl -s http://localhost/posts
+kubectl logs deployment/comments
+{"ec254b00":{"id":"ec254b00","title":"Hello IPSSI","comments":[{"id":"d0c863b8","content":"salut","status":"approved"},{"id":"b54968f2","content":"j aime orange","status":"rejected"}]}}
+> comments@1.0.0 start
+> nodemon index.js
+
+[nodemon] 2.0.22
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): *.*
+[nodemon] watching extensions: js,mjs,json
+[nodemon] starting `node index.js`
+Listening on 4001
+Event Received: PostCreated
+Event Received: CommentCreated
+Event Received: CommentModerated
+Event Received: CommentUpdated
+Event Received: CommentCreated
+Event Received: CommentModerated
+Event Received: CommentUpdated
+alilahbib@Alolo-2 microservices % 
+
+
+
+
+
+
+
+
