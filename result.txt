@@ -180,6 +180,21 @@ docker/desktop-storage-provisioner                   v2.0                       
 alilahbib@Alolo-2 microservices % 
 
 
+alilahbib@Alolo-2 microservices % kubectl apply -f k8s/
+deployment.apps/client unchanged
+service/client-srv unchanged
+deployment.apps/comments unchanged
+service/comments-srv unchanged
+deployment.apps/event-bus unchanged
+service/event-bus-srv unchanged
+ingress.networking.k8s.io/ingress-srv unchanged
+deployment.apps/moderation unchanged
+service/moderation-srv unchanged
+deployment.apps/posts unchanged
+service/posts-clusterip-srv unchanged
+deployment.apps/query unchanged
+service/query-srv unchanged
+alilahbib@Alolo-2 microservices % 
 
 
 
